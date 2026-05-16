@@ -1,0 +1,32 @@
+SECTION 1: KM-05-KT01: Mean
+What Is the Mean?
+
+Answer:
+- The mean (arithmetic mean) is the sum of all values divided by the number of values: $\bar{x}=\frac{1}{n}\sum_{i=1}^n x_i$.
+- It represents the central (average) value for interval or ratio data and is sensitive to outliers and skew.
+
+SECTION 2: KM-05-KT02: Standard deviation
+What is Standard Deviation?
+
+Answer:
+- Standard deviation (SD) measures how spread out values are around the mean. For a population: $\sigma=\sqrt{\frac{1}{N}\sum_{i=1}^N (x_i-\mu)^2}$; for a sample: $s=\sqrt{\frac{1}{n-1}\sum_{i=1}^n (x_i-\bar{x})^2}$.
+- SD is in the same units as the data and helps interpret variability (roughly 68% of values within ±1 SD for near-normal data).
+
+SECTION 3: KM-05-KT03: Regression
+What is a regression used for?
+
+Answer:
+- Regression models the relationship between a dependent variable and one or more independent variables to estimate effects, test hypotheses, and make predictions.
+- Examples: simple linear regression quantifies the change in the response per unit change in a predictor; multiple regression adjusts for other variables to isolate independent associations.
+
+SECTION 4: KM-05-KT04: Sample size determination
+Sample size determination method disadvantages
+
+Answer:
+- Requires assumptions or estimates (e.g., expected variance, effect size, or proportion). If these are wrong, the calculated sample size may be inadequate or wasteful.
+- Relies on chosen significance level and power; different choices lead to very different sample sizes.
+- Does not account for nonresponse, missing data, measurement error, or clustering unless explicitly incorporated, so practical sample needs are often larger.
+- For complex designs (stratification, clustering, multi-arm trials), formulas are more complex and easier to misapply.
+- Finite population correction and practical constraints (cost, time, logistics) may limit achievable sample size.
+
+End of answers.

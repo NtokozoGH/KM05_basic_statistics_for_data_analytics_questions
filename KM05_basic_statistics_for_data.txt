@@ -1,0 +1,18 @@
+SECTION 1: KM-05-KT01: Mean 25%
+When should I use mean or median?
+
+Capture your answer here…
+SECTION 2: KM-05-KT02: Standard deviation 25%
+SECTION 2: KM-05-KT02: Standard deviation 25%
+Why we use standard deviation in statistics?
+
+Capture your answer here…
+SECTION 3: KM-05-KT03: Regression 25%
+SECTION 3: KM-05-KT03: Regression 25%
+What Is Regression?
+
+Capture your answer here…
+SECTION 4: KM-05-KT04: Sample size determination 25%
+SECTION 4: KM-05-KT04: Sample size determination 25%
+Explain the formula and calculation of Sample size determination
+

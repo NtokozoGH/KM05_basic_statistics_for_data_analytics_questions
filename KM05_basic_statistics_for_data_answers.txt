@@ -1,0 +1,61 @@
+SECTION 1: KM-05-KT01: Mean
+When should I use mean or median?
+
+Answer:
+- Use the mean when the data are measured on an interval/ratio scale, the distribution is approximately symmetric (no strong skew), and there are no influential outliers. The mean uses all values and is efficient for normally-distributed data.
+- Use the median when the distribution is skewed, contains outliers, or for ordinal data. The median is a robust measure of central tendency and better represents the "typical" value in skewed or heavy-tailed distributions.
+- Practical rule: if mean and median are close and the data look symmetric, report the mean; if they differ substantially or the distribution is skewed, report the median (and consider reporting both).
+
+SECTION 2: KM-05-KT02: Standard deviation
+Why we use standard deviation in statistics?
+
+Answer:
+- Standard deviation (SD) quantifies the spread (dispersion) of values around the mean. It is the square root of the variance and expressed in the same units as the data, making interpretation direct.
+- SD describes how much individual observations typically differ from the mean (approx. 68% within ±1 SD, 95% within ±2 SD for roughly normal data).
+- We use SD for comparing variability between datasets, for forming confidence intervals, hypothesis testing, and in many statistical models (e.g., regression residuals). It is fundamental to inferential statistics because it connects sample variability to uncertainty in estimates.
+
+SECTION 3: KM-05-KT03: Regression
+What Is Regression?
+
+Answer:
+- Regression is a set of statistical methods for modeling and quantifying the relationship between a dependent (response) variable and one or more independent (predictor) variables.
+- Goals: estimate how predictors affect the response, test hypotheses about relationships, and predict future/unknown values.
+- Example: simple linear regression fits a line y = β0 + β1 x + ε where β1 is the change in y for a one-unit change in x, and ε is the error term. Key outputs include coefficient estimates, their standard errors, R² (proportion of variance explained), and residual diagnostics.
+- Regression relies on assumptions (for linear regression): linearity, independence, homoscedasticity (constant variance of errors), and normally-distributed errors (for inference). Violations suggest alternative models or transformations.
+
+SECTION 4: KM-05-KT04: Sample size determination
+Explain the formula and calculation of Sample size determination
+
+Answer:
+- Sample size depends on the objective (estimating a mean, estimating a proportion, or testing a hypothesis), desired precision, confidence level, and variability.
+- For estimating a population mean with margin of error E and known/estimated population SD σ at confidence level (1−α):
+
+  n = (Z_{α/2} * σ / E)²
+
+  where Z_{α/2} is the standard normal critical value (e.g., 1.96 for 95% confidence).
+
+  Example: to estimate a mean with E = 2, σ ≈ 10, 95% CI → n = (1.96*10/2)² = (19.6/2)² = (9.8)² ≈ 96.04 → round up to n = 97.
+
+- For estimating a proportion p with margin of error E at confidence level (1−α):
+
+  n = (Z_{α/2}² * p * (1−p)) / E²
+
+  If p is unknown, use p = 0.5 to maximize required n (conservative).
+
+  Example: 95% CI, E = 0.05, p = 0.5 → n = (1.96² * 0.25) / 0.05² ≈ (3.8416 * 0.25) / 0.0025 ≈ 0.9604 / 0.0025 = 384.16 → n = 385.
+
+- Finite population correction (when sample is a non-negligible fraction of population N):
+
+  n_adj = (N * n) / (N + n − 1)
+
+  where n is the sample size from the infinite-population formula.
+
+- For hypothesis tests or power calculations (detecting an effect size δ with power 1−β): formulas incorporate the desired power and both type I (α) and type II (β) error rates, typically using Z or t critical values and the expected effect size.
+
+- Steps to calculate sample size:
+  1. Define the parameter to estimate (mean/proportion) or hypothesis to test.
+  2. Choose confidence level (or α) and desired margin of error E (or power and effect size for tests).
+  3. Obtain an estimate of variability (σ or p). If unknown, use conservative values (σ from pilot study or p = 0.5).
+  4. Plug into the appropriate formula and round up to the next whole integer. Apply finite population correction if needed.
+
+End of answers.
